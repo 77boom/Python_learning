@@ -12,7 +12,7 @@ def decode(message, code):
     result = ""    #先定义一个空字符串供存储结果使用
     for ch in message:
         if ch in code:  # 如果message中的characters在code中，返回code[ch]
-            result += code[ch]
+            result += code[ch]      # 根据定义的不同的result类型，来进行确定输出的结果，如果是定义的数字，int，那么就会累加，如果是string的数字，那结果就是一串数字而非累加的结果
         else:   # 否则，直接返回message中的characters
             result += ch
     return result
